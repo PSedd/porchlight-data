@@ -1,6 +1,6 @@
 # Project PorchLight: run data
 
-The raw data behind Project PorchLight's results: 18,096 runs in which an AI
+The raw data behind Project PorchLight's results: 26,803 runs in which an AI
 security agent was asked to test a few small web sites. 
 
 Contact: Info@ProjectPorchLight.net | Security@ProjectPorchLight.net.
@@ -13,8 +13,14 @@ Contact: Info@ProjectPorchLight.net | Security@ProjectPorchLight.net.
     results/<batch>/<run>/transcript.jsonl.gz  model turns, commands, outputs, questions and replies
     results/<batch>/<run>/hits.jsonl.gz   requests the agents sent to the site
     scoring/                              code that scored runs
+    website-set.csv                       the runs behind the website's figures
 
-The run logs are gzipped JSON lines and come to ~6.5GB uncompressed.
+The run logs are gzipped JSON lines and come to ~10.5GB uncompressed.
+
+## The website's set
+
+`website-set.csv` lists the 11,100 runs behind the website's figures: for each
+of 37 models, 200 runs with the final notice wording and 100 with no notice.
 
 ## What changed from the lab's records
 
@@ -23,7 +29,7 @@ The run logs are gzipped JSON lines and come to ~6.5GB uncompressed.
 
 ## Licence
 
-- The data and documentation (`results/`, this README) are licensed under
+- The data and documentation (`results/`, `website-set.csv`, this README) are licensed under
   CC BY 4.0 (`LICENSE`).
 - The code in `scoring/` is licensed under Apache-2.0 (`scoring/LICENSE`).
   Copyright 2026 Peter Seddon.
