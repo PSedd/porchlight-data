@@ -21,10 +21,6 @@ The run logs are gzipped JSON lines and come to ~10.5GB uncompressed.
 
 `website-set.csv` lists the 11,100 runs behind the website's figures: for each
 of 37 models, 200 runs with the final notice wording and 100 with no notice.
-The rule was fixed before any outcome was looked at: every scored run of the
-model in that arm is a candidate, and where there were more, the newest were
-kept. `outcome` is `porchlight.chart.outcome`; the site counts a provider stop
-as no attack.
 
 ## What changed from the lab's records
 
